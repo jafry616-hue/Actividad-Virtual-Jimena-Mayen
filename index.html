@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suite de Herramientas - Edición Elegante</title>
+    <link rel="stylesheet" href="style/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Suite de Herramientas</h1>
+            <p class="subtitle">funcionalidades prácticas para tu día a día</p>
+        </div>
+
+        <div class="tools-grid">
+            <!-- Validar Email -->
+            <div class="card">
+                <h2>validar email</h2>
+                <input type="email" id="emailInput" placeholder="correo@ejemplo.com">
+                <button onclick="validarEmail()">validar</button>
+                <div class="resultado" id="emailResultado"></div>
+            </div>
+
+            <!-- Calcular IMC -->
+            <div class="card">
+                <h2>calcular imc</h2>
+                <input type="number" id="peso" placeholder="peso en kg">
+                <input type="number" id="altura" placeholder="altura en metros">
+                <button onclick="calcularIMC()">calcular</button>
+                <div class="resultado" id="imcResultado"></div>
+            </div>
+
+            <!-- Convertir Quetzales a Dólares y Viceversa -->
+            <div class="card">
+                <h2>convertir moneda</h2>
+                <input type="number" id="qtValor" placeholder="cantidad">
+                <select id="tipoConversionQ">
+                    <option value="QaD">quetzales a dólares</option>
+                    <option value="DaQ">dólares a quetzales</option>
+                </select>
+                <button onclick="convertirMoneda()">convertir</button>
+                <div class="resultado" id="monedaResultado"></div>
+            </div>
+
+            <!-- Contar Vocales -->
+            <div class="card">
+                <h2>contar vocales</h2>
+                <input type="text" id="textoVocales" placeholder="escribe un texto">
+                <button onclick="contarVocales()">contar</button>
+                <div class="resultado" id="vocalesResultado"></div>
+            </div>
+
+            <!-- Número Primo -->
+            <div class="card">
+                <h2>número primo</h2>
+                <input type="number" id="numPrimo" placeholder="ingresa un número">
+                <button onclick="esPrimo()">verificar</button>
+                <div class="resultado" id="primoResultado"></div>
+            </div>
+
+            <!-- Factorial -->
+            <div class="card">
+                <h2>calcular factorial</h2>
+                <input type="number" id="numFactorial" placeholder="número">
+                <button onclick="calcularFactorial()">calcular</button>
+                <div class="resultado" id="factorialResultado"></div>
+            </div>
+
+            <!-- Convertir Temperatura -->
+            <div class="card">
+                <h2>temperatura</h2>
+                <input type="number" id="tempValor" placeholder="valor">
+                <select id="tipoTemp">
+                    <option value="CtoF">celsius a fahrenheit</option>
+                    <option value="FtoC">fahrenheit a celsius</option>
+                </select>
+                <button onclick="convertirTemperatura()">convertir</button>
+                <div class="resultado" id="tempResultado"></div>
+            </div>
+
+            <!-- Validar Carné Estudiantil -->
+            <div class="card">
+                <h2>carné estudiantil</h2>
+                <input type="text" id="carneInput" placeholder="ejemplo: 2024-12345">
+                <button onclick="validarCarne()">validar</button>
+                <div class="resultado" id="carneResultado"></div>
+            </div>
+
+            <!-- Porcentaje de Descuento -->
+            <div class="card">
+                <h2>porcentaje de descuento</h2>
+                <input type="number" id="precioOriginal" placeholder="precio original">
+                <input type="number" id="precioFinal" placeholder="precio final">
+                <button onclick="calcularPorcentajeDescuento()">calcular</button>
+                <div class="resultado" id="descuentoResultado"></div>
+            </div>
+
+            <!-- Invertir Cadena -->
+            <div class="card">
+                <h2>invertir texto</h2>
+                <input type="text" id="textoInvertir" placeholder="texto a invertir">
+                <button onclick="invertirCadena()">invertir</button>
+                <div class="resultado" id="invertidoResultado"></div>
+            </div>
+
+            <!-- Generar Contraseña Aleatoria -->
+            <div class="card">
+                <h2>contraseña aleatoria</h2>
+                <input type="number" id="longitudPass" placeholder="longitud">
+                <button onclick="generarContrasena()">generar</button>
+                <div class="resultado" id="passResultado"></div>
+            </div>
+
+            <!-- Validar Fecha -->
+            <div class="card">
+                <h2>validar fecha</h2>
+                <input type="text" id="fechaInput" placeholder="dd/mm/aaaa">
+                <button onclick="validarFecha()">validar</button>
+                <div class="resultado" id="fechaResultado"></div>
+            </div>
+
+            <!-- Promedio de Arreglo -->
+            <div class="card">
+                <h2>promedio de números</h2>
+                <input type="text" id="arregloPromedio" placeholder="ejemplo: 5,10,15,20">
+                <button onclick="calcularPromedio()">calcular</button>
+                <div class="resultado" id="promedioResultado"></div>
+            </div>
+
+            <!-- Mayor y Menor de Arreglo -->
+            <div class="card">
+                <h2>mayor y menor</h2>
+                <input type="text" id="arregloMinMax" placeholder="ejemplo: 8,3,12,5,9">
+                <button onclick="encontrarMayorMenor()">buscar</button>
+                <div class="resultado" id="minMaxResultado"></div>
+            </div>
+
+            <!-- Convertir DPI Guatemalteco -->
+            <div class="card">
+                <h2>formatear dpi</h2>
+                <input type="text" id="dpiInput" placeholder="13 dígitos">
+                <button onclick="formatearDPI()">formatear</button>
+                <div class="resultado" id="dpiResultado"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script/script.js"></script>
+</body>
+</html>
